@@ -1,0 +1,67 @@
+{
+  "macros": [
+    {
+      "nome": "preparar-editor",
+      "descricao": "Abre o editor no projeto e posiciona o cursor",
+      "tags": ["editor", "trabalho"],
+      "parametros": { "projeto": "projeto-sem-nome", "arquivo": "README.md" },
+      "passos": [
+        { "tipo": "abrir", "alvo": "editor de código" },
+        { "tipo": "espera", "ms": 900 },
+        { "tipo": "tecla", "valor": "ctrl+p" },
+        { "tipo": "texto", "valor": "{{projeto}}/{{arquivo}}" },
+        { "tipo": "tecla", "valor": "enter" }
+      ]
+    },
+    {
+      "nome": "silenciar-avisos",
+      "descricao": "Liga o modo foco e fecha as abas de conversa",
+      "tags": ["foco", "trabalho"],
+      "parametros": { "minutos": "50" },
+      "passos": [
+        { "tipo": "clique", "alvo": "ícone de notificações" },
+        { "tipo": "clique", "alvo": "botão não perturbe por {{minutos}} min" },
+        { "tipo": "tecla", "valor": "ctrl+shift+m" }
+      ]
+    },
+    {
+      "nome": "comecar-o-dia",
+      "descricao": "Sequência da manhã: editor, foco ou conversa, registro",
+      "tags": ["rotina", "trabalho"],
+      "parametros": { "projeto": "", "modo": "foco", "autor": "Thiago" },
+      "passos": [
+        { "tipo": "definir", "variavel": "saudacao", "valor": "Bom dia, {{autor}}" },
+        {
+          "tipo": "macro",
+          "macro": "preparar-editor",
+          "parametros": { "projeto": "{{projeto}}", "arquivo": "notas-de-hoje.md" }
+        },
+        {
+          "tipo": "condicao",
+          "se": { "variavel": "modo", "operador": "==", "valor": "foco" },
+          "entao": [
+            { "tipo": "macro", "macro": "silenciar-avisos", "parametros": { "minutos": "90" } },
+            { "tipo": "texto", "valor": "{{saudacao}} — modo foco ligado." }
+          ],
+          "senao": [
+            { "tipo": "abrir", "alvo": "app de conversa da equipe" },
+            { "tipo": "texto", "valor": "{{saudacao}}, pessoal!" }
+          ]
+        },
+        { "tipo": "comando", "valor": "git -C {{projeto}} status" }
+      ]
+    },
+    {
+      "nome": "encerrar-o-dia",
+      "descricao": "Salva tudo, registra o resumo e fecha o editor",
+      "tags": ["rotina", "editor"],
+      "parametros": { "projeto": "" },
+      "passos": [
+        { "tipo": "tecla", "valor": "ctrl+k s" },
+        { "tipo": "comando", "valor": "git -C {{projeto}} add -A && git -C {{projeto}} commit -m resumo-do-dia" },
+        { "tipo": "espera", "ms": 600 },
+        { "tipo": "tecla", "valor": "ctrl+q" }
+      ]
+    }
+  ]
+}
