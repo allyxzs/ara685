@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="418" viewBox="0 0 660 418">
+<rect width="660" height="418" fill="#3a2a1c"/>
+<text x="24" y="34" font-family="Georgia, serif" font-size="19" fill="#f3e5c3">ARA 685 · a fita de “comecar-o-dia” (modo foco)</text>
+<text x="24" y="54" font-family="Georgia, serif" font-size="12" fill="#cbb98f">dry-run: cada coluna é um passo do trace; furo vazado = pulado pela condição</text>
+<rect x="78" y="54" width="572" height="254" rx="4" fill="#f6ecd2" stroke="#d8c69a"/>
+<circle cx="109" cy="61" r="2.4" fill="#c9b483"/>
+<circle cx="109" cy="301" r="2.4" fill="#c9b483"/>
+<circle cx="143" cy="61" r="2.4" fill="#c9b483"/>
+<circle cx="143" cy="301" r="2.4" fill="#c9b483"/>
+<circle cx="177" cy="61" r="2.4" fill="#c9b483"/>
+<circle cx="177" cy="301" r="2.4" fill="#c9b483"/>
+<circle cx="211" cy="61" r="2.4" fill="#c9b483"/>
+<circle cx="211" cy="301" r="2.4" fill="#c9b483"/>
+<circle cx="245" cy="61" r="2.4" fill="#c9b483"/>
+<circle cx="245" cy="301" r="2.4" fill="#c9b483"/>
+<circle cx="279" cy="61" r="2.4" fill="#c9b483"/>
+<circle cx="279" cy="301" r="2.4" fill="#c9b483"/>
+<circle cx="313" cy="61" r="2.4" fill="#c9b483"/>
+<circle cx="313" cy="301" r="2.4" fill="#c9b483"/>
+<circle cx="347" cy="61" r="2.4" fill="#c9b483"/>
+<circle cx="347" cy="301" r="2.4" fill="#c9b483"/>
+<circle cx="381" cy="61" r="2.4" fill="#c9b483"/>
+<circle cx="381" cy="301" r="2.4" fill="#c9b483"/>
+<circle cx="415" cy="61" r="2.4" fill="#c9b483"/>
+<circle cx="415" cy="301" r="2.4" fill="#c9b483"/>
+<circle cx="449" cy="61" r="2.4" fill="#c9b483"/>
+<circle cx="449" cy="301" r="2.4" fill="#c9b483"/>
+<circle cx="483" cy="61" r="2.4" fill="#c9b483"/>
+<circle cx="483" cy="301" r="2.4" fill="#c9b483"/>
+<circle cx="517" cy="61" r="2.4" fill="#c9b483"/>
+<circle cx="517" cy="301" r="2.4" fill="#c9b483"/>
+<circle cx="551" cy="61" r="2.4" fill="#c9b483"/>
+<circle cx="551" cy="301" r="2.4" fill="#c9b483"/>
+<circle cx="585" cy="61" r="2.4" fill="#c9b483"/>
+<circle cx="585" cy="301" r="2.4" fill="#c9b483"/>
+<circle cx="619" cy="61" r="2.4" fill="#c9b483"/>
+<circle cx="619" cy="301" r="2.4" fill="#c9b483"/>
+<text x="70" y="81" text-anchor="end" font-family="Georgia, serif" font-size="12" fill="#f3e5c3">abrir</text>
+<line x1="84" y1="77" x2="644" y2="77" stroke="#e3d3a8" stroke-width="1"/>
+<text x="70" y="107" text-anchor="end" font-family="Georgia, serif" font-size="12" fill="#f3e5c3">tecla</text>
+<line x1="84" y1="103" x2="644" y2="103" stroke="#e3d3a8" stroke-width="1"/>
+<text x="70" y="133" text-anchor="end" font-family="Georgia, serif" font-size="12" fill="#f3e5c3">texto</text>
+<line x1="84" y1="129" x2="644" y2="129" stroke="#e3d3a8" stroke-width="1"/>
+<text x="70" y="159" text-anchor="end" font-family="Georgia, serif" font-size="12" fill="#f3e5c3">clique</text>
+<line x1="84" y1="155" x2="644" y2="155" stroke="#e3d3a8" stroke-width="1"/>
+<text x="70" y="185" text-anchor="end" font-family="Georgia, serif" font-size="12" fill="#f3e5c3">espera</text>
+<line x1="84" y1="181" x2="644" y2="181" stroke="#e3d3a8" stroke-width="1"/>
+<text x="70" y="211" text-anchor="end" font-family="Georgia, serif" font-size="12" fill="#f3e5c3">comando</text>
+<line x1="84" y1="207" x2="644" y2="207" stroke="#e3d3a8" stroke-width="1"/>
+<text x="70" y="237" text-anchor="end" font-family="Georgia, serif" font-size="12" fill="#f3e5c3">definir</text>
+<line x1="84" y1="233" x2="644" y2="233" stroke="#e3d3a8" stroke-width="1"/>
+<text x="70" y="263" text-anchor="end" font-family="Georgia, serif" font-size="12" fill="#f3e5c3">macro</text>
+<line x1="84" y1="259" x2="644" y2="259" stroke="#e3d3a8" stroke-width="1"/>
+<text x="70" y="289" text-anchor="end" font-family="Georgia, serif" font-size="12" fill="#f3e5c3">condicao</text>
+<line x1="84" y1="285" x2="644" y2="285" stroke="#e3d3a8" stroke-width="1"/>
+<rect x="104" y="225" width="10" height="16" rx="5" fill="#1e7a7a"><title>1. definir saudacao = "Bom dia, Thiago"</title></rect>
+<text x="109" y="324" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#cbb98f">1</text>
+<rect x="138" y="251" width="10" height="16" rx="5" fill="#a8326e"><title>2. chamar macro "preparar-editor" (projeto="ara685", arquivo="notas-de-hoje.md")</title></rect>
+<text x="143" y="324" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#cbb98f">2</text>
+<rect x="172" y="69" width="10" height="16" rx="5" fill="#b3392e"><title>3. abrir editor de código</title></rect>
+<text x="177" y="324" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#cbb98f">3</text>
+<rect x="206" y="173" width="10" height="16" rx="5" fill="#7a6a53"><title>4. esperar 900 ms</title></rect>
+<text x="211" y="324" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#cbb98f">4</text>
+<rect x="240" y="95" width="10" height="16" rx="5" fill="#2e5f8a"><title>5. tecla ctrl+p</title></rect>
+<text x="245" y="324" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#cbb98f">5</text>
+<rect x="274" y="121" width="10" height="16" rx="5" fill="#3d7a44"><title>6. digitar "ara685/notas-de-hoje.md"</title></rect>
+<text x="279" y="324" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#cbb98f">6</text>
+<rect x="308" y="95" width="10" height="16" rx="5" fill="#2e5f8a"><title>7. tecla enter</title></rect>
+<text x="313" y="324" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#cbb98f">7</text>
+<rect x="342" y="277" width="10" height="16" rx="5" fill="#222222"><title>8. se modo == "foco" (atual: "foco") → verdadeiro</title></rect>
+<text x="347" y="324" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#cbb98f">8</text>
+<rect x="376" y="251" width="10" height="16" rx="5" fill="#a8326e"><title>9. chamar macro "silenciar-avisos" (minutos="90")</title></rect>
+<text x="381" y="324" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#cbb98f">9</text>
+<rect x="410" y="147" width="10" height="16" rx="5" fill="#c77b1e"><title>10. clicar em ícone de notificações</title></rect>
+<text x="415" y="324" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#cbb98f">10</text>
+<rect x="444" y="147" width="10" height="16" rx="5" fill="#c77b1e"><title>11. clicar em botão não perturbe por 90 min</title></rect>
+<text x="449" y="324" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#cbb98f">11</text>
+<rect x="478" y="95" width="10" height="16" rx="5" fill="#2e5f8a"><title>12. tecla ctrl+shift+m</title></rect>
+<text x="483" y="324" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#cbb98f">12</text>
+<rect x="512" y="121" width="10" height="16" rx="5" fill="#3d7a44"><title>13. digitar "Bom dia, Thiago — modo foco ligado."</title></rect>
+<text x="517" y="324" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#cbb98f">13</text>
+<circle cx="551" cy="77" r="7" fill="#f6ecd2" stroke="#b3392e" stroke-width="2" stroke-dasharray="3 2"><title>abrir app de conversa da equipe (pulado)</title></circle>
+<text x="551" y="324" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#cbb98f">14</text>
+<circle cx="585" cy="129" r="7" fill="#f6ecd2" stroke="#3d7a44" stroke-width="2" stroke-dasharray="3 2"><title>digitar "Bom dia, Thiago, pessoal!" (pulado)</title></circle>
+<text x="585" y="324" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#cbb98f">15</text>
+<rect x="614" y="199" width="10" height="16" rx="5" fill="#5b3a8a"><title>16. comando (só descrito, nunca executado): git -C ara685 status</title></rect>
+<text x="619" y="324" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#cbb98f">16</text>
+<text x="24" y="352" font-family="Georgia, serif" font-size="13" fill="#f3e5c3">Tempo estimado por macro na simulação (ms)</text>
+<text x="70" y="377" text-anchor="end" font-family="Georgia, serif" font-size="11" fill="#cbb98f">comecar-o-dia</text>
+<rect x="92" y="366" width="293" height="13" rx="3" fill="#c9a24b"/>
+<text x="393" y="377" font-family="Georgia, serif" font-size="11" fill="#f3e5c3">2390 ms</text>
+<text x="70" y="397" text-anchor="end" font-family="Georgia, serif" font-size="11" fill="#cbb98f">preparar-editor</text>
+<rect x="92" y="386" width="428" height="13" rx="3" fill="#c9a24b"/>
+<text x="528" y="397" font-family="Georgia, serif" font-size="11" fill="#f3e5c3">3495 ms</text>
+<text x="70" y="417" text-anchor="end" font-family="Georgia, serif" font-size="11" fill="#cbb98f">silenciar-avisos</text>
+<rect x="92" y="406" width="108" height="13" rx="3" fill="#c9a24b"/>
+<text x="208" y="417" font-family="Georgia, serif" font-size="11" fill="#f3e5c3">880 ms</text>
+</svg>

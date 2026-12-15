@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="28" fill="#3a2a1c"/>
+  <rect x="14" y="14" width="212" height="212" rx="20" fill="none" stroke="#8a6a24" stroke-width="3"/>
+  <!-- cilindros da pianola -->
+  <rect x="30" y="52" width="26" height="136" rx="13" fill="#e8d9ae" stroke="#8a7648" stroke-width="2"/>
+  <rect x="184" y="52" width="26" height="136" rx="13" fill="#e8d9ae" stroke="#8a7648" stroke-width="2"/>
+  <circle cx="43" cy="46" r="10" fill="#7a5c22"/><circle cx="43" cy="194" r="10" fill="#7a5c22"/>
+  <circle cx="197" cy="46" r="10" fill="#7a5c22"/><circle cx="197" cy="194" r="10" fill="#7a5c22"/>
+  <!-- fita de papel creme -->
+  <rect x="58" y="52" width="124" height="136" fill="#f6ecd2" stroke="#d8c69a" stroke-width="2"/>
+  <!-- furos coloridos por tipo de passo -->
+  <rect x="70" y="66" width="11" height="17" rx="5" fill="#1e7a7a"/>
+  <rect x="90" y="96" width="11" height="17" rx="5" fill="#b3392e"/>
+  <rect x="110" y="76" width="11" height="17" rx="5" fill="#2e5f8a"/>
+  <rect x="130" y="116" width="11" height="17" rx="5" fill="#3d7a44"/>
+  <rect x="150" y="86" width="11" height="17" rx="5" fill="#a8326e"/>
+  <rect x="70" y="136" width="11" height="17" rx="5" fill="#c77b1e"/>
+  <rect x="100" y="152" width="11" height="17" rx="5" fill="#f6ecd2" stroke="#5b3a8a" stroke-width="2" stroke-dasharray="3 2"/>
+  <rect x="140" y="146" width="11" height="17" rx="5" fill="#222222"/>
+  <!-- placa de latão -->
+  <rect x="72" y="196" width="96" height="26" rx="6" fill="#c9a24b" stroke="#8a6a24" stroke-width="2"/>
+  <text x="120" y="214" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#3a2a10">685</text>
+</svg>
