@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes
+        run: |
+          chmod +x bin/ara685
+          ./bin/ara685 --version
+          node --test tests/*.test.ts
+      - name: Demonstração determinística
+        run: ./bin/ara685 demo
+      - name: Comando principal no exemplo
+        run: |
+          ./bin/ara685 simular exemplo/biblioteca.json --macro comecar-o-dia --param projeto=ara685 --param modo=foco
+          ./bin/ara685 validar exemplo/biblioteca.json
+          ./bin/ara685 buscar exemplo/biblioteca.json --tag trabalho
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara685 grafico > /tmp/ara685-grafico.svg
+          diff assets/grafico.svg /tmp/ara685-grafico.svg
